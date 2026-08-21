@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bgCare" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#23c8ff"/>
+      <stop offset="100%" stop-color="#0a3a6a"/>
+    </radialGradient>
+    <filter id="cG"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgCare)"/>
+  <!-- Heart -->
+  <g filter="url(#cG)" transform="translate(400 400) scale(2.6)">
+    <path d="M0,40 q-60,-60 0,-100 q60,-40 60,40 q0,-80 60,-40 q60,40 0,100 z" fill="#ff5fa8"/>
+  </g>
+  <!-- Pulse line -->
+  <polyline points="40,400 200,400 260,300 320,500 380,200 440,600 500,400 760,400" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.85"/>
+  <!-- Plus marks -->
+  <g fill="#ffffff" opacity="0.7" font-family="Arial Black" font-size="48" font-weight="900">
+    <text x="120" y="700">+</text><text x="640" y="700">+</text>
+  </g>
+</svg>

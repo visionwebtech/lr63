@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bgShop" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ff5a8a"/>
+      <stop offset="100%" stop-color="#7a2a4a"/>
+    </radialGradient>
+    <filter id="shG"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgShop)"/>
+  <!-- Shopping bag -->
+  <g filter="url(#shG)" transform="translate(400 400)">
+    <rect x="-140" y="-100" width="280" height="280" rx="20" fill="#ffffff" opacity="0.95"/>
+    <path d="M-70,-100 v-50 a70,70 0 0,1 140,0 v50" fill="none" stroke="#ffffff" stroke-width="14"/>
+    <text x="0" y="40" font-family="Arial Black" font-size="60" font-weight="900" text-anchor="middle" fill="#ff5a8a">SHOP</text>
+    <text x="0" y="90" font-family="Arial" font-size="22" text-anchor="middle" fill="#7a2a4a" letter-spacing="2">NEW COLLECTION</text>
+  </g>
+  <!-- Tag price -->
+  <g filter="url(#shG)" opacity="0.95">
+    <polygon points="600,180 700,200 700,260 600,280 580,230" fill="#ffd27a" stroke="#7a5b22" stroke-width="2"/>
+    <circle cx="585" cy="225" r="5" fill="#7a5b22"/>
+  </g>
+</svg>

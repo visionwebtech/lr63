@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bgFashion" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#7afbd4"/>
+      <stop offset="100%" stop-color="#0a3a2a"/>
+    </radialGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e0e0"/>
+    </linearGradient>
+    <filter id="fG"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgFashion)"/>
+  <!-- Runway lines -->
+  <g stroke="#ffffff" stroke-opacity="0.3" fill="none">
+    <line x1="0" y1="700" x2="800" y2="600"/>
+    <line x1="0" y1="800" x2="800" y2="700"/>
+  </g>
+  <!-- Hanger silhouette -->
+  <g filter="url(#fG)" transform="translate(400 400)" stroke="#ffffff" stroke-width="3" fill="none">
+    <path d="M-40,-220 a40,40 0 1,1 80,0"/>
+    <line x1="0" y1="-180" x2="0" y2="-140"/>
+    <path d="M-180,140 L0,-140 L180,140 Z" stroke-width="0" fill="url(#dress)"/>
+    <path d="M-180,140 L0,-140 L180,140" stroke-width="2"/>
+  </g>
+  <!-- Spotlight -->
+  <g opacity="0.35">
+    <polygon points="400,0 200,800 600,800" fill="#ffffff"/>
+  </g>
+</svg>
